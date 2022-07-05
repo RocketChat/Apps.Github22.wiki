@@ -6,7 +6,7 @@ Feature List :
 
 1. See Repository Data Inside Rocket Chat : PRs, Issues, Contributors, Overview
 2. See Pull Request changes inside RocketChat : See file Changes Diffs and all you need to review a PR.
-3. Authentication using Rocket.Chat Apps Engine Oauth2Client and Scheduler Api. [Documentation](https://github.com/RocketChat/Apps.Github22/wiki/Authentication-using-RC-OAuth2-Module-and-RC-Apps-Scheduler)
+3. [Authentication using Rocket.Chat Apps Engine Oauth2Client and Scheduler Api](https://github.com/RocketChat/Apps.Github22/wiki/Authentication-using-RC-OAuth2-Module-and-RC-Apps-Scheduler)
 
 Proposed Features 
 
