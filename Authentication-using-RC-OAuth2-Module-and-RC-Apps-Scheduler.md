@@ -7,7 +7,7 @@
 ## Adding OAuth2 to Rocket.Chat App
 
 * The First Step is to setup the OAuth2 client in the Rocket.Chat App - [Example](https://developer.rocket.chat/apps-engine/fundamentals-of-apps/oauth2-client). 
-* Create a GitHub OAuth App as shown over [here]((https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app) and note down the Client ID and Client Secret of the OAuth2 app.  
+* Create a GitHub OAuth App as shown over [here](https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app) and note down the Client ID and Client Secret of the OAuth2 app.  
 * The OAuthClient Setup will enable 2 setting which are needed by our Rocket.Chat App to login to GitHub using GitHub OAuth App. Enter the OAuth Apps Client ID and Client Secret of the GitHub App.
 
 ![image](https://user-images.githubusercontent.com/70485812/177425963-bc778d25-026d-4197-89d5-2bd9466a441a.png)
