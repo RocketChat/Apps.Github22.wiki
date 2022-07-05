@@ -23,6 +23,7 @@
 * As soon as the user is authenticated we need to schedule a process which will delete the stored token from the server and logout the user.
 * We [register a processor](https://github.com/samad-yar-khan/Apps.Github22/blob/webhooks/github/GithubApp.ts#L152-L178) in the apps configuration using a unique ID. This processer will run [deleteOAuthToken](https://github.com/samad-yar-khan/Apps.Github22/blob/webhooks/github/processors/deleteOAthToken.ts#L18-L49) method to delete the token.
 * We use `modify.getScheduler().scheduleOnce(deleteTokenTask)` inside our custom [authorizationCallback()](https://github.com/samad-yar-khan/Apps.Github22/blob/webhooks/github/GithubApp.ts#L47-L72) method to schedule the processer to logout the user and delete the token exactly 7 days after login.
+* Some method required to get the access token or delete the access token need to be declared separately in `auth.js` as we cannot access the `OAthClientInstance` inside processers and other method. The Implementation for these can be seen over [here](https://github.com/samad-yar-khan/Apps.Github22/blob/webhooks/github/persistance/auth.ts#L63-#L128)
 
  
 
