@@ -4,6 +4,11 @@
 * We used [OAth2](https://auth0.com/intro-to-iam/what-is-oauth-2/) mechanism with [Rocket.Chat Apps Engine OAuth2](https://github.com/RocketChat/Rocket.Chat.Apps-engine/blob/alpha/src/server/oauth2/OAuth2Client.ts) module and [GitHub OAuth App](https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app).
 * [Rocket.Chat Apps Scheduler API](https://developer.rocket.chat/apps-engine/fundamentals-of-apps/scheduler-api) is used to logout the user after a week.
 
+## Authentication User Flow
+
+![Authentication User Flow](https://user-images.githubusercontent.com/70485812/177564645-15f6a342-2b43-4933-8073-cc8e339dc889.png)
+
+
 ## Adding OAuth2 to Rocket.Chat App
 
 * The First Step is to setup the OAuth2 client in the Rocket.Chat App - [Example](https://developer.rocket.chat/apps-engine/fundamentals-of-apps/oauth2-client). 
