@@ -61,7 +61,7 @@ The user can similarly unsubscribe from events in the following fashion, by clic
   * The code for the above mentioned solution can be found [here](https://github.com/samad-yar-khan/Apps.Github22/blob/webhooks/github/handlers/ExecuteViewSubmitHandler.ts#L51-#L90).
   * Similar Logic can be used for deleting subscriptions as well. The code for unsubscribing can be found over [here](https://github.com/samad-yar-khan/Apps.Github22/blob/webhooks/github/handlers/ExecuteBlockActionHandler.ts#L143-#L169).
   * [Subscribing to different events from a single hook in different rooms and updating hook (EDGE CASE DEMO)](https://user-images.githubusercontent.com/70485812/177528143-cdf5f667-c2fd-4a15-ada7-7776909cd411.mp4)
-  * [Unsubscribing from events in a rooms and deleting non required hook events (EDGE CASE DEMO)](https://user-images.githubusercontent.com/70485812/177529002-4e0de75c-95cc-4709-80f2-b0e2ecdd3273.mp4)
+  * [Unsubscribing from events in a room and deleting non required hook events (EDGE CASE DEMO)](https://user-images.githubusercontent.com/70485812/177529002-4e0de75c-95cc-4709-80f2-b0e2ecdd3273.mp4)
 
 
 
