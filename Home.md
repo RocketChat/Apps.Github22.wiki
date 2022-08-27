@@ -15,4 +15,4 @@ Proposed Features
 
 1. Improve Code Reviews by adding a javascript based to the Github App : [WIP](https://github.com/RocketChat/Apps.Github22/wiki/Pull-Request-Reviews---Editor-Integration).
 2. Merge and Comments on PRs right from Rocket.Chat.
-3. Assigning issues to developers right from Rocket.Chat : Will also store the data in the Rocket.Chat channel, similar to the ToDo app.
+3. Assigning issues to developers right from Rocket.Chat : Assign Issues and Sharing Issues from Rocket.Chat
