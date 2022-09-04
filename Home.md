@@ -10,7 +10,7 @@ Feature List :
 4. [GitHub WebHooks / Repository Event Subscriptions](https://github.com/RocketChat/Apps.Github22/wiki/GitHub-Event-Subscriptions) : [Pull Request #7](https://github.com/RocketChat/Apps.Github22/pull/7).
 5. [GitHub Search](https://github.com/RocketChat/Apps.Github22/wiki/GitHub-Search) : Add modal which enables users to search github issues, pull requests using and view the results inside RocketChat. : [Pull Request #15](https://github.com/RocketChat/Apps.Github22/pull/15)
 6. [Open New Issues from Rocket.Chat](https://github.com/RocketChat/Apps.Github22/wiki/Open-New-Issues-from-Rocket.Chat) : [Pull Request #11](https://github.com/RocketChat/Apps.Github22/pull/11)
-7. [Merge Pull Request and add Comments](https://github.com/RocketChat/Apps.Github22/wiki/Merge-PRs-and-Add-Comments) : [Pull Request #18]((https://github.com/RocketChat/Apps.Github22/pull/18))
+7. [Merge Pull Request and add Comments](https://github.com/RocketChat/Apps.Github22/wiki/Merge-PRs-and-Add-Comments) : [Pull Request #18](https://github.com/RocketChat/Apps.Github22/pull/18)
 
 Proposed Features 
 
