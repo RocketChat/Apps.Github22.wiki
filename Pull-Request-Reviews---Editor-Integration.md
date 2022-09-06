@@ -31,6 +31,13 @@ Blocker : The `SectionBlock` will simply truncate all the white spaces before th
 
 ## Extending Code Editor Integration to fuselage and Apps-Engine
 
+<p>
+      Adding a re-usable element component to Apps-Engine, requires us to add the component in fuselage and ui-kit packages in the fuselage, fuselage-ui-kit package in Rocket.Chat and the Apps Engine ui-kit.
+</p>
+<div align="center">
+    <img src="https://user-images.githubusercontent.com/70485812/188572167-27d24f96-6f75-4c4a-bcbc-ac2c30126448.png" width="650" alt="google-summer-of-code">
+</div>
+
 ### 1) fuselage 
 
 - Rocket.Chat uses React Components from the [fuselage](https://github.com/RocketChat/fuselage) package to build the user interface.
@@ -40,14 +47,42 @@ Blocker : The `SectionBlock` will simply truncate all the white spaces before th
 - The fuselage package with the Ace Code Editor can be found over [here](https://github.com/samad-yar-khan/fuselage/tree/CodeEditorInputAce/packages/fuselage). 
 
 <div align="center">
-    <img src="https://user-images.githubusercontent.com/70485812/188572167-27d24f96-6f75-4c4a-bcbc-ac2c30126448.png" width="650" alt="google-summer-of-code">
-    <b> 
-        <p>
-      Adding a re-usable element component to Apps-Engine, requires us to add the component in fuselage and ui-kit packages in the fuselage, fuselage-ui-kit package in Rocket.Chat and the Apps Engine ui-kit.
-        </p>
-    </b>
+    <img src="https://user-images.githubusercontent.com/70485812/188690488-7ce66182-2209-4411-8d20-c1bd27699a86.JPG" width="70%" alt="storybook-code-editor">
+<p>
+Code Editor in StoryBook
+</p>
 </div>
 
-### 2) ui-kit
 
-- The element definition to be used by the ui-kit to use the comp
+### 2) ui-kit (fuselage)
+
+- For any Apps Engine UIKit element, we must add the element/block definition in [fuselage/ui-kit](https://github.com/RocketChat/fuselage/tree/develop/packages/ui-kit).
+- ui-kit contains definitions of blocks/elements along which are to be used by apps-engine developer, this also contains the parameters to be passed by the AppsEngine developer at the time of creation of an element or block which renders the fuselage component.
+- fusaelage-ui-kit uses the ui-kit definitions to render the elements as per the payload.
+- The ui-kit changes to add add the Code Editor Element to the kit can be found over [here](https://github.com/samad-yar-khan/fuselage/tree/CodeEditorAce/packages/ui-kit).
+- It made more sense to consider Code Editor as an extension of the the current `PlainTextInputElement` of the ui-kit. So, whenever the `code` prop of an InputElement block is set to true, we can render the CodeEditor as the input block element when needed and take code input from users aswell. The branch for this changes can be found over [here](https://github.com/samad-yar-khan/fuselage/tree/CodeEditorInputAce/packages/ui-kit).
+
+### 3) fuselage-ui-kit
+
+- fuselage-ui-kit is a [fuselage package](https://github.com/RocketChat/fuselage/tree/develop/packages/fuselage-ui-kit), but Rocket.Chat is going through structural changes to build a mono-repo structure and the fuselage-ui-kit can be found inside the [packages](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages) inside [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat).
+- ui-kit elements can be tested inside modals and banners using storybook.
+- All ui-kit elements are added in the fuselage-ui-kit in order for them to be rendered inside Rocket.Chat on receiving a payload from the Rocket.Chat.Apps-Engine.
+- fuselage-ui-kit relies on ui-kit determine the components props/parameters and on fuselage to import and render the component on different surfaces such as banners or modals.
+- The fuselage-ui-kit branch with the `CodeEditorInputElement` can be found over [here](https://github.com/samad-yar-khan/Rocket.Chat/tree/CodeEditorComponent/packages/fuselage-ui-kit). Here we have introduced the `code` parameter or prop to the `PlainTextInputElement` which helps us render a the `CodeEditor` whenever a payload, with `code` set to true, is received from the Apps-Engine.
+- Other Implementation with the independent code editor block in fuselage-ui-kit can be found over [here](https://github.com/samad-yar-khan/fuselage/tree/CodeEditorInputAce/packages/fuselage-ui-kit).
+- The Code Editor Component in storybook inside the fuselage-ui-kit can be found below.
+
+<div align="center">
+    <img src="https://user-images.githubusercontent.com/70485812/188724006-dbdacfaf-1665-4687-bcac-7c43183d7219.JPG" width="70%" alt="code editor">
+<p>
+Code Editor Input in Banner
+</p>
+</div>
+
+<div align="center">
+    <img src="https://user-images.githubusercontent.com/70485812/188724022-0c9fd0f5-54ad-4c24-a0a1-62162ab4d575.JPG" width="70%" alt="code editor">
+<p>
+Code Editor Input in Modal
+</p>
+</div>
+
