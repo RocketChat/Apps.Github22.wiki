@@ -5,7 +5,7 @@ The GitHub App aims at extending github functionality to RocketChat and enable d
 Feature List : 
 
 1. See Repository Data Inside Rocket Chat : PRs, Issues, Contributors, Overview; [Pull Request #1](https://github.com/RocketChat/Apps.Github22/pull/1) 
-2. See Pull Request changes inside RocketChat : See file Changes Diffs and all you need to review a PR.
+2. See Pull Request changes inside RocketChat :  [Pull Request #7](https://github.com/RocketChat/Apps.Github22/pull/7).
 3. [Authentication using Rocket.Chat Apps Engine Oauth2Client and Scheduler Api](https://github.com/RocketChat/Apps.Github22/wiki/Authentication-using-RC-OAuth2-Module-and-RC-Apps-Scheduler) : [Pull Request #7](https://github.com/RocketChat/Apps.Github22/pull/7)
 4. [GitHub WebHooks / Repository Event Subscriptions](https://github.com/RocketChat/Apps.Github22/wiki/GitHub-Event-Subscriptions) : [Pull Request #7](https://github.com/RocketChat/Apps.Github22/pull/7).
 5. [GitHub Search](https://github.com/RocketChat/Apps.Github22/wiki/GitHub-Search) : [Pull Request #15](https://github.com/RocketChat/Apps.Github22/pull/15)
