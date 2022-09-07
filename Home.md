@@ -12,7 +12,4 @@ Feature List :
 6. [Open New Issues from Rocket.Chat](https://github.com/RocketChat/Apps.Github22/wiki/Open-New-Issues-from-Rocket.Chat) : [Pull Request #11](https://github.com/RocketChat/Apps.Github22/pull/11)
 7. [Merge Pull Request and add Comments](https://github.com/RocketChat/Apps.Github22/wiki/Merge-PRs-and-Add-Comments) : [Pull Request #18](https://github.com/RocketChat/Apps.Github22/pull/18)
 8. [Assigning and Sharing Issues](https://github.com/RocketChat/Apps.Github22/wiki/Assigning-issues-from-Rocket.Chat) : [Pull Request #20](https://github.com/RocketChat/Apps.Github22/pull/20)
-
-Proposed Features 
-
-1. Improve Code Reviews by adding a javascript based web editor : [WIP](https://github.com/RocketChat/Apps.Github22/wiki/Pull-Request-Reviews---Editor-Integration).
+9. [Improving Code Reviews by adding a Code Editor element to ui-kit](https://github.com/RocketChat/Apps.Github22/wiki/Pull-Request-Reviews--:-Integrating-Code-Editor-with-Syntax-Highlighting)
