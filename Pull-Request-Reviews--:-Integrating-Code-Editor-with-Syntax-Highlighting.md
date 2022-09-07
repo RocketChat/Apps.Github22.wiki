@@ -1,4 +1,4 @@
-# Pull Request Reviews
+# Pull Request Reviews  : Integrating Code Editor with Syntax Highlighting
 
 One of the features which was essential to the Github Rocket.Chat App was to have the ability to review code changes from a pull request and merge the PR right from RocketChat. We were able to fetch the code changes of a PR inside modals but they lacked style, syntax highlighting and indentation, it was plane text and on different line.
 
@@ -86,3 +86,10 @@ Code Editor Input in Modal
 </p>
 </div>
 
+### 4) Rocket.Chat.Apps-engine (ui-kit)
+
+- After adding the ui element/block to [fuselage](https://github.com/RocketChat/fuselage/tree/develop/packages/fuselage), [ui-kit](https://github.com/RocketChat/fuselage/tree/develop/packages/ui-kit) and [fuselage-ui-kit](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/fuselage-ui-kit), in order to make the block element re-usable by Rocket.Chat App developers, we must make changes to [Rocket.Chat.App-engine/ui-kit](https://github.com/RocketChat/Rocket.Chat.Apps-engine/tree/alpha/src/definition/uikit).
+- To add new block/element, we must add typescript interfaces which define the ui-element properties similar to the ones in [fuselage/ui-kit](https://github.com/RocketChat/fuselage/blob/develop/packages/ui-kit). 
+- We need to create the methods such as [`CodeEditorBlock`](https://github.com/samad-yar-khan/Rocket.Chat.Apps-engine/blob/codeEditor/src/definition/uikit/blocks/BlockBuilder.ts#L90-L94) to the [`BlockBuilder`](https://github.com/samad-yar-khan/Rocket.Chat.Apps-engine/blob/codeEditor/src/definition/uikit/blocks/BlockBuilder.ts#L39) class, which is used to develop ui-blocks for any Rocket.Chat App.
+-  [`BlockBuilder`](https://github.com/samad-yar-khan/Rocket.Chat.Apps-engine/blob/codeEditor/src/definition/uikit/blocks/BlockBuilder.ts#L39) sends a payload to the Rocket.Chat server and the ui-block is rendered using [fuselage-ui-kit](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/fuselage-ui-kit). Rocket.Chat.Apps-engine branch consisting of a new CodeEditor element can be found over [here](https://github.com/samad-yar-khan/Rocket.Chat.Apps-engine/tree/codeEditor).
+- Sometimes its not needed to add new elements but we need to modify existing elements to add new functionality to available elements. Rocket.Chat.Apps-engine branch which extends the `InputElement` to use CodeEditor for a Code Input can be found over [here](https://github.com/samad-yar-khan/Rocket.Chat.Apps-engine/tree/codeEditorInput).
